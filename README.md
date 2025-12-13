@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @arikah1ka
-- 👀 I’m interested in c++
-- 🌱 I’m currently learning c++
+- 👀 I’m interested in python
+- 🌱 I’m currently learning python
 - 💞️ I’m looking to collaborate on nothing
 - 📫 How to reach me - telegram: https://t.me/mistinhead
 - 😄 Pronouns: ...
